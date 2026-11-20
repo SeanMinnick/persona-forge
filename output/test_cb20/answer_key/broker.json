@@ -1,0 +1,2330 @@
+{
+  "module": "broker",
+  "account_to_persona": {
+    "brk-00001": "pers_004",
+    "brk-00002": "pers_015",
+    "brk-00003": "pers_010",
+    "brk-00004": "pers_002",
+    "brk-00005": "pers_014",
+    "brk-00006": "pers_017",
+    "brk-00007": "pers_016",
+    "brk-00008": "pers_004",
+    "brk-00009": "pers_004",
+    "brk-00010": "pers_020",
+    "brk-00011": "pers_013",
+    "brk-00012": "pers_011",
+    "brk-00013": "pers_005",
+    "brk-00014": "pers_001",
+    "brk-00015": "pers_001",
+    "brk-00016": "pers_018",
+    "brk-00017": "pers_009",
+    "brk-00018": "pers_012",
+    "brk-00019": "pers_004",
+    "brk-00020": "pers_013",
+    "brk-00021": "pers_014",
+    "brk-00022": "pers_007",
+    "brk-00023": "pers_009"
+  },
+  "obs_to_persona": {
+    "brk-00001": "pers_004",
+    "brk-00002": "pers_015",
+    "brk-00003": "pers_010",
+    "brk-00004": "pers_002",
+    "brk-00005": "pers_014",
+    "brk-00006": "pers_017",
+    "brk-00007": "pers_016",
+    "brk-00008": "pers_004",
+    "brk-00009": "pers_004",
+    "brk-00010": "pers_020",
+    "brk-00011": "pers_013",
+    "brk-00012": "pers_011",
+    "brk-00013": "pers_005",
+    "brk-00014": "pers_001",
+    "brk-00015": "pers_001",
+    "brk-00016": "pers_018",
+    "brk-00017": "pers_009",
+    "brk-00018": "pers_012",
+    "brk-00019": "pers_004",
+    "brk-00020": "pers_013",
+    "brk-00021": "pers_014",
+    "brk-00022": "pers_007",
+    "brk-00023": "pers_009"
+  },
+  "obs_signal": {
+    "brk-00001": {
+      "record_age_days": 1015,
+      "stale_address": false,
+      "stale_surname": false,
+      "stale_employer": true,
+      "corrupted_fields": {
+        "name_first": {
+          "from": "Malik",
+          "to": "",
+          "ops": [
+            "edit",
+            "miss"
+          ]
+        },
+        "name_last": {
+          "from": "Phillips",
+          "to": "Philoips",
+          "ops": [
+            "keyboard"
+          ]
+        },
+        "city": {
+          "from": "Seattle",
+          "to": "Seattule",
+          "ops": [
+            "edit"
+          ]
+        },
+        "state": {
+          "from": "WA",
+          "to": "WV",
+          "ops": [
+            "cate_val"
+          ]
+        }
+      },
+      "swapped_fields": null,
+      "inference_truth": {
+        "age_range": "28-32",
+        "homeowner_status": "Renter"
+      },
+      "inference_wrong": [
+        "age_range"
+      ],
+      "occupation_truth": "hair stylist",
+      "occupation_wrong": false,
+      "true_city": "Seattle, WA, USA",
+      "clean": {
+        "name_last": "Phillips",
+        "city": "Seattle",
+        "state": "WA",
+        "email": "malik88@outlook.com",
+        "age_range": "28-32",
+        "homeowner_status": "Renter"
+      },
+      "current": {
+        "name_last": "Phillips",
+        "city": "Seattle",
+        "state": "WA",
+        "email": "malik88@outlook.com",
+        "age_range": "33-37",
+        "homeowner_status": "Renter"
+      },
+      "accuracy": 0.588,
+      "fields_present": [
+        "age_range",
+        "city",
+        "confidence",
+        "email",
+        "homeowner_status",
+        "name_last",
+        "record_date",
+        "source",
+        "state"
+      ],
+      "eligible_fields": [
+        "city",
+        "email",
+        "name_first",
+        "name_last",
+        "state"
+      ]
+    },
+    "brk-00002": {
+      "record_age_days": 2181,
+      "stale_address": true,
+      "stale_surname": false,
+      "stale_employer": false,
+      "corrupted_fields": {
+        "employer": {
+          "from": "Lone Star IT Services",
+          "to": "Lone Star IT Serlvices",
+          "ops": [
+            "edit"
+          ]
+        }
+      },
+      "swapped_fields": null,
+      "inference_truth": {
+        "age_range": "23-27",
+        "income_bracket": "$150K-$199K",
+        "education_level": "Bachelors",
+        "marital_status": "Single"
+      },
+      "inference_wrong": [
+        "age_range",
+        "marital_status"
+      ],
+      "occupation_truth": "network administrator",
+      "occupation_wrong": false,
+      "true_city": "San Antonio, TX, USA",
+      "clean": {
+        "name_first": "Nathaniel",
+        "name_last": "Rossi",
+        "street_address": "63 Juniper Avenue",
+        "unit": "Unit 36",
+        "city": "San Antonio",
+        "state": "TX",
+        "zip": "75052",
+        "employer": "Lone Star IT Services",
+        "occupation_title": "network administrator",
+        "age_range": "23-27",
+        "income_bracket": "$150K-$199K",
+        "education_level": "Bachelors",
+        "marital_status": "Single"
+      },
+      "current": {
+        "name_first": "Nathaniel",
+        "name_last": "Rossi",
+        "street_address": "2070 Highland Terrace",
+        "unit": "",
+        "city": "San Antonio",
+        "state": "TX",
+        "zip": "75069",
+        "employer": "Lone Star IT Services",
+        "occupation_title": "network administrator",
+        "age_range": "28-32",
+        "income_bracket": "$150K-$199K",
+        "education_level": "Bachelors",
+        "marital_status": "Single"
+      },
+      "accuracy": 0.728,
+      "fields_present": [
+        "age_range",
+        "city",
+        "confidence",
+        "education_level",
+        "employer",
+        "income_bracket",
+        "marital_status",
+        "name_first",
+        "name_last",
+        "occupation_title",
+        "record_date",
+        "source",
+        "state",
+        "street_address",
+        "unit",
+        "zip"
+      ],
+      "eligible_fields": [
+        "city",
+        "employer",
+        "name_first",
+        "name_last",
+        "occupation_title",
+        "state",
+        "street_address",
+        "unit",
+        "zip"
+      ]
+    },
+    "brk-00003": {
+      "record_age_days": 1280,
+      "stale_address": false,
+      "stale_surname": false,
+      "stale_employer": true,
+      "corrupted_fields": {
+        "name_last": {
+          "from": "Walker",
+          "to": "Walkrr",
+          "ops": [
+            "keyboard"
+          ]
+        },
+        "state": {
+          "from": "MO",
+          "to": "MT",
+          "ops": [
+            "cate_val"
+          ]
+        },
+        "employer": {
+          "from": "Midwest Electric Works",
+          "to": "Midwest Electric prks",
+          "ops": [
+            "keyboard",
+            "edit"
+          ]
+        }
+      },
+      "swapped_fields": null,
+      "inference_truth": {
+        "age_range": "43-47",
+        "homeowner_status": "Probable Renter",
+        "household_size": "1"
+      },
+      "inference_wrong": [],
+      "occupation_truth": "electrician",
+      "occupation_wrong": false,
+      "true_city": "Kansas City, MO, USA",
+      "clean": {
+        "name_first": "Aalap",
+        "name_last": "Walker",
+        "state": "MO",
+        "zip": "63067",
+        "employer": "Midwest Electric Works",
+        "age_range": "43-47",
+        "homeowner_status": "Probable Renter",
+        "household_size": "1"
+      },
+      "current": {
+        "name_first": "Aalap",
+        "name_last": "Walker",
+        "state": "MO",
+        "zip": "63067",
+        "employer": "KC Electrical Solutions",
+        "age_range": "48-52",
+        "homeowner_status": "Probable Renter",
+        "household_size": "1"
+      },
+      "accuracy": 0.74,
+      "fields_present": [
+        "age_range",
+        "alias",
+        "confidence",
+        "employer",
+        "homeowner_status",
+        "household_size",
+        "name_first",
+        "name_last",
+        "record_date",
+        "source",
+        "state",
+        "zip"
+      ],
+      "eligible_fields": [
+        "employer",
+        "name_first",
+        "name_last",
+        "state",
+        "zip"
+      ]
+    },
+    "brk-00004": {
+      "record_age_days": 662,
+      "stale_address": true,
+      "stale_surname": false,
+      "stale_employer": false,
+      "corrupted_fields": {
+        "employer": {
+          "from": "Queen City Tech Solutions",
+          "to": "Queen City Tech Solutinos",
+          "ops": [
+            "edit"
+          ]
+        }
+      },
+      "swapped_fields": null,
+      "inference_truth": {
+        "age_range": "18-22",
+        "marital_status": "Single",
+        "household_size": "1"
+      },
+      "inference_wrong": [],
+      "occupation_truth": "IT support specialist",
+      "occupation_wrong": false,
+      "true_city": "Charlotte, NC, USA",
+      "clean": {
+        "name_first": "Sean",
+        "name_last": "Roberts",
+        "street_address": "125 Aspen Lane",
+        "city": "Charlotte",
+        "state": "NC",
+        "phone": "(919) 741-8004",
+        "employer": "Queen City Tech Solutions",
+        "age_range": "18-22",
+        "marital_status": "Single",
+        "household_size": "1"
+      },
+      "current": {
+        "name_first": "Sean",
+        "name_last": "Roberts",
+        "street_address": "120 Pemberton Place",
+        "city": "Charlotte",
+        "state": "NC",
+        "phone": "(336) 329-3296",
+        "employer": "Queen City Tech Solutions",
+        "age_range": "23-27",
+        "marital_status": "Single",
+        "household_size": "1"
+      },
+      "accuracy": 0.752,
+      "fields_present": [
+        "age_range",
+        "city",
+        "confidence",
+        "employer",
+        "household_size",
+        "marital_status",
+        "name_first",
+        "name_last",
+        "phone",
+        "record_date",
+        "source",
+        "state",
+        "street_address"
+      ],
+      "eligible_fields": [
+        "city",
+        "employer",
+        "name_first",
+        "name_last",
+        "phone",
+        "state",
+        "street_address"
+      ]
+    },
+    "brk-00005": {
+      "record_age_days": 499,
+      "stale_address": false,
+      "stale_surname": false,
+      "stale_employer": true,
+      "corrupted_fields": {},
+      "swapped_fields": null,
+      "inference_truth": {
+        "age_range": "53-57",
+        "income_bracket": "$25K-$49K",
+        "education_level": "High School",
+        "marital_status": "Married",
+        "homeowner_status": "Probable Renter",
+        "household_size": "2"
+      },
+      "inference_wrong": [],
+      "occupation_truth": "line cook",
+      "occupation_wrong": false,
+      "true_city": "Sacramento, CA, USA",
+      "clean": {
+        "name_first": "Quinn",
+        "name_last": "Sanchez",
+        "street_address": "3149 Birch Trail",
+        "state": "CA",
+        "age_range": "53-57",
+        "income_bracket": "$25K-$49K",
+        "education_level": "High School",
+        "marital_status": "Married",
+        "homeowner_status": "Probable Renter",
+        "household_size": "2"
+      },
+      "current": {
+        "name_first": "Quinn",
+        "name_last": "Sanchez",
+        "street_address": "3149 Birch Trail",
+        "state": "CA",
+        "age_range": "53-57",
+        "income_bracket": "$25K-$49K",
+        "education_level": "High School",
+        "marital_status": "Married",
+        "homeowner_status": "Probable Renter",
+        "household_size": "2"
+      },
+      "accuracy": 0.788,
+      "fields_present": [
+        "age_range",
+        "confidence",
+        "education_level",
+        "homeowner_status",
+        "household_size",
+        "income_bracket",
+        "marital_status",
+        "name_first",
+        "name_last",
+        "record_date",
+        "source",
+        "state",
+        "street_address"
+      ],
+      "eligible_fields": [
+        "name_first",
+        "name_last",
+        "state",
+        "street_address"
+      ]
+    },
+    "brk-00006": {
+      "record_age_days": 40,
+      "stale_address": false,
+      "stale_surname": false,
+      "stale_employer": false,
+      "corrupted_fields": {},
+      "swapped_fields": null,
+      "inference_truth": {
+        "age_range": "58-62",
+        "education_level": "High School",
+        "marital_status": "Widowed",
+        "homeowner_status": "Probable Renter",
+        "household_size": "1"
+      },
+      "inference_wrong": [
+        "education_level"
+      ],
+      "occupation_truth": "construction worker",
+      "occupation_wrong": false,
+      "true_city": "Billings, MT, USA",
+      "clean": {
+        "name_first": "Aurora",
+        "name_last": "Nelson",
+        "city": "Billings",
+        "state": "MT",
+        "zip": "59603",
+        "email": "auroranelson@sbcglobal.net",
+        "occupation_title": "construction worker",
+        "age_range": "58-62",
+        "education_level": "High School",
+        "marital_status": "Widowed",
+        "homeowner_status": "Probable Renter",
+        "household_size": "1"
+      },
+      "current": {
+        "name_first": "Aurora",
+        "name_last": "Nelson",
+        "city": "Billings",
+        "state": "MT",
+        "zip": "59603",
+        "email": "auroranelson@sbcglobal.net",
+        "occupation_title": "construction worker",
+        "age_range": "58-62",
+        "education_level": "High School",
+        "marital_status": "Widowed",
+        "homeowner_status": "Probable Renter",
+        "household_size": "1"
+      },
+      "accuracy": 0.852,
+      "fields_present": [
+        "age_range",
+        "alias",
+        "city",
+        "confidence",
+        "education_level",
+        "email",
+        "homeowner_status",
+        "household_size",
+        "marital_status",
+        "name_first",
+        "name_last",
+        "occupation_title",
+        "record_date",
+        "source",
+        "state",
+        "zip"
+      ],
+      "eligible_fields": [
+        "city",
+        "email",
+        "name_first",
+        "name_last",
+        "occupation_title",
+        "state",
+        "zip"
+      ]
+    },
+    "brk-00007": {
+      "record_age_days": 111,
+      "stale_address": false,
+      "stale_surname": false,
+      "stale_employer": false,
+      "corrupted_fields": {
+        "name_last": {
+          "from": "Scott",
+          "to": "Scot",
+          "ops": [
+            "cate_val"
+          ]
+        },
+        "street_address": {
+          "from": "161 Wilson Boulevard",
+          "to": "",
+          "ops": [
+            "miss"
+          ]
+        },
+        "email": {
+          "from": "felixscott@msn.com",
+          "to": "felixsqcott@msn.com",
+          "ops": [
+            "edit"
+          ]
+        }
+      },
+      "swapped_fields": null,
+      "inference_truth": {
+        "age_range": "58-62",
+        "income_bracket": "$75K-$99K",
+        "homeowner_status": "Probable Homeowner",
+        "household_size": "1"
+      },
+      "inference_wrong": [
+        "homeowner_status",
+        "income_bracket"
+      ],
+      "occupation_truth": "truck driver",
+      "occupation_wrong": false,
+      "true_city": "Portland, OR, USA",
+      "clean": {
+        "name_first": "Felix",
+        "name_last": "Scott",
+        "state": "OR",
+        "zip": "97251",
+        "email": "felixscott@msn.com",
+        "age_range": "58-62",
+        "income_bracket": "$75K-$99K",
+        "homeowner_status": "Probable Homeowner",
+        "household_size": "1"
+      },
+      "current": {
+        "name_first": "Felix",
+        "name_last": "Scott",
+        "state": "OR",
+        "zip": "97251",
+        "email": "felixscott@msn.com",
+        "age_range": "58-62",
+        "income_bracket": "$75K-$99K",
+        "homeowner_status": "Probable Homeowner",
+        "household_size": "1"
+      },
+      "accuracy": 0.732,
+      "fields_present": [
+        "age_range",
+        "confidence",
+        "email",
+        "homeowner_status",
+        "household_size",
+        "income_bracket",
+        "name_first",
+        "name_last",
+        "record_date",
+        "source",
+        "state",
+        "zip"
+      ],
+      "eligible_fields": [
+        "email",
+        "name_first",
+        "name_last",
+        "state",
+        "street_address",
+        "zip"
+      ]
+    },
+    "brk-00008": {
+      "record_age_days": 435,
+      "stale_address": false,
+      "stale_surname": false,
+      "stale_employer": false,
+      "corrupted_fields": {
+        "name_first": {
+          "from": "Malik",
+          "to": "Malikk",
+          "ops": [
+            "edit"
+          ]
+        },
+        "street_address": {
+          "from": "5718 SE Calloway Place",
+          "to": "57 18 SE Calloway Pl",
+          "ops": [
+            "word",
+            "abbrev"
+          ]
+        }
+      },
+      "swapped_fields": null,
+      "inference_truth": {
+        "age_range": "28-32",
+        "homeowner_status": "Renter"
+      },
+      "inference_wrong": [
+        "age_range"
+      ],
+      "occupation_truth": "hair stylist",
+      "occupation_wrong": false,
+      "true_city": "Seattle, WA, USA",
+      "clean": {
+        "name_first": "Malik",
+        "name_last": "Phillips",
+        "dob": "1993",
+        "street_address": "5718 SE Calloway Place",
+        "city": "Seattle",
+        "state": "WA",
+        "zip": "98238",
+        "age_range": "28-32",
+        "homeowner_status": "Renter"
+      },
+      "current": {
+        "name_first": "Malik",
+        "name_last": "Phillips",
+        "dob": "1993",
+        "street_address": "5718 SE Calloway Place",
+        "city": "Seattle",
+        "state": "WA",
+        "zip": "98238",
+        "age_range": "33-37",
+        "homeowner_status": "Renter"
+      },
+      "accuracy": 0.588,
+      "fields_present": [
+        "age_range",
+        "city",
+        "confidence",
+        "dob",
+        "homeowner_status",
+        "name_first",
+        "name_last",
+        "record_date",
+        "source",
+        "state",
+        "street_address",
+        "zip"
+      ],
+      "eligible_fields": [
+        "city",
+        "dob",
+        "name_first",
+        "name_last",
+        "state",
+        "street_address",
+        "zip"
+      ]
+    },
+    "brk-00009": {
+      "record_age_days": 135,
+      "stale_address": false,
+      "stale_surname": false,
+      "stale_employer": false,
+      "corrupted_fields": {},
+      "swapped_fields": null,
+      "inference_truth": {
+        "income_bracket": "$25K-$49K",
+        "household_size": "1"
+      },
+      "inference_wrong": [
+        "income_bracket"
+      ],
+      "occupation_truth": "hair stylist",
+      "occupation_wrong": false,
+      "true_city": "Seattle, WA, USA",
+      "clean": {
+        "name_first": "Malik",
+        "name_last": "Phillips",
+        "dob": "1993-05-03",
+        "street_address": "5718 SE Calloway Place",
+        "city": "Seattle",
+        "state": "WA",
+        "income_bracket": "$25K-$49K",
+        "household_size": "1"
+      },
+      "current": {
+        "name_first": "Malik",
+        "name_last": "Phillips",
+        "dob": "1993-05-03",
+        "street_address": "5718 SE Calloway Place",
+        "city": "Seattle",
+        "state": "WA",
+        "income_bracket": "$25K-$49K",
+        "household_size": "1"
+      },
+      "accuracy": 0.588,
+      "fields_present": [
+        "city",
+        "confidence",
+        "dob",
+        "household_size",
+        "income_bracket",
+        "name_first",
+        "name_last",
+        "record_date",
+        "source",
+        "state",
+        "street_address"
+      ],
+      "eligible_fields": [
+        "city",
+        "dob",
+        "name_first",
+        "name_last",
+        "state",
+        "street_address"
+      ]
+    },
+    "brk-00010": {
+      "record_age_days": 852,
+      "stale_address": false,
+      "stale_surname": false,
+      "stale_employer": true,
+      "corrupted_fields": {
+        "name_last": {
+          "from": "Collins",
+          "to": "Colliris",
+          "ops": [
+            "ocr"
+          ]
+        }
+      },
+      "swapped_fields": null,
+      "inference_truth": {
+        "income_bracket": "$75K-$99K",
+        "homeowner_status": "Probable Renter"
+      },
+      "inference_wrong": [],
+      "occupation_truth": "journalist",
+      "occupation_wrong": false,
+      "true_city": "Omaha, NE, USA",
+      "clean": {
+        "name_first": "Landon",
+        "name_last": "Collins",
+        "dob": "2003-03-01",
+        "street_address": "5549 Foundry Court",
+        "city": "Omaha",
+        "state": "NE",
+        "zip": "68077",
+        "phone": "(402) 991-1809",
+        "email": "lcollins@protonmail.com",
+        "income_bracket": "$75K-$99K",
+        "homeowner_status": "Probable Renter"
+      },
+      "current": {
+        "name_first": "Landon",
+        "name_last": "Collins",
+        "dob": "2003-03-01",
+        "street_address": "5549 Foundry Court",
+        "city": "Omaha",
+        "state": "NE",
+        "zip": "68077",
+        "phone": "(402) 991-1809",
+        "email": "lcollins@protonmail.com",
+        "income_bracket": "$75K-$99K",
+        "homeowner_status": "Probable Renter"
+      },
+      "accuracy": 0.824,
+      "fields_present": [
+        "alias",
+        "city",
+        "confidence",
+        "dob",
+        "email",
+        "homeowner_status",
+        "income_bracket",
+        "name_first",
+        "name_last",
+        "phone",
+        "record_date",
+        "source",
+        "state",
+        "street_address",
+        "zip"
+      ],
+      "eligible_fields": [
+        "city",
+        "dob",
+        "email",
+        "name_first",
+        "name_last",
+        "phone",
+        "state",
+        "street_address",
+        "zip"
+      ]
+    },
+    "brk-00011": {
+      "record_age_days": 722,
+      "stale_address": false,
+      "stale_surname": false,
+      "stale_employer": false,
+      "corrupted_fields": {
+        "name_first": {
+          "from": "Savannah",
+          "to": "Savsnncah",
+          "ops": [
+            "keyboard",
+            "edit"
+          ]
+        }
+      },
+      "swapped_fields": null,
+      "inference_truth": {
+        "age_range": "58-62",
+        "marital_status": "Divorced",
+        "homeowner_status": "Probable Homeowner",
+        "household_size": "1"
+      },
+      "inference_wrong": [
+        "household_size",
+        "marital_status"
+      ],
+      "occupation_truth": "chef",
+      "occupation_wrong": false,
+      "true_city": "Boston, MA, USA",
+      "clean": {
+        "name_first": "Savannah",
+        "name_last": "Wright",
+        "state": "MA",
+        "zip": "02631",
+        "phone": "(508) 455-8884",
+        "age_range": "58-62",
+        "marital_status": "Divorced",
+        "homeowner_status": "Probable Homeowner",
+        "household_size": "1"
+      },
+      "current": {
+        "name_first": "Savannah",
+        "name_last": "Wright",
+        "state": "MA",
+        "zip": "02631",
+        "phone": "(508) 455-8884",
+        "age_range": "58-62",
+        "marital_status": "Divorced",
+        "homeowner_status": "Probable Homeowner",
+        "household_size": "1"
+      },
+      "accuracy": 0.816,
+      "fields_present": [
+        "age_range",
+        "alias",
+        "confidence",
+        "homeowner_status",
+        "household_size",
+        "marital_status",
+        "name_first",
+        "name_last",
+        "phone",
+        "record_date",
+        "source",
+        "state",
+        "zip"
+      ],
+      "eligible_fields": [
+        "name_first",
+        "name_last",
+        "phone",
+        "state",
+        "zip"
+      ]
+    },
+    "brk-00012": {
+      "record_age_days": 10,
+      "stale_address": false,
+      "stale_surname": false,
+      "stale_employer": false,
+      "corrupted_fields": {
+        "email": {
+          "from": "jkim@me.com",
+          "to": "jkirn@me.com",
+          "ops": [
+            "ocr"
+          ]
+        }
+      },
+      "swapped_fields": null,
+      "inference_truth": {
+        "age_range": "53-57",
+        "education_level": "Some College",
+        "household_size": "4"
+      },
+      "inference_wrong": [
+        "education_level"
+      ],
+      "occupation_truth": "auto mechanic",
+      "occupation_wrong": false,
+      "true_city": "Seattle, WA, USA",
+      "clean": {
+        "name_first": "James",
+        "name_last": "Kim",
+        "street_address": "3202 W Jefferson Place",
+        "city": "Seattle",
+        "state": "WA",
+        "zip": "98260",
+        "phone": "(206) 868-2733",
+        "email": "jkim@me.com",
+        "occupation_title": "auto mechanic",
+        "age_range": "53-57",
+        "education_level": "Some College",
+        "household_size": "4"
+      },
+      "current": {
+        "name_first": "James",
+        "name_last": "Kim",
+        "street_address": "3202 W Jefferson Place",
+        "city": "Seattle",
+        "state": "WA",
+        "zip": "98260",
+        "phone": "(206) 868-2733",
+        "email": "jkim@me.com",
+        "occupation_title": "auto mechanic",
+        "age_range": "53-57",
+        "education_level": "Some College",
+        "household_size": "4"
+      },
+      "accuracy": 0.804,
+      "fields_present": [
+        "age_range",
+        "city",
+        "confidence",
+        "education_level",
+        "email",
+        "household_size",
+        "name_first",
+        "name_last",
+        "occupation_title",
+        "phone",
+        "record_date",
+        "source",
+        "state",
+        "street_address",
+        "zip"
+      ],
+      "eligible_fields": [
+        "city",
+        "email",
+        "name_first",
+        "name_last",
+        "occupation_title",
+        "phone",
+        "state",
+        "street_address",
+        "zip"
+      ]
+    },
+    "brk-00013": {
+      "record_age_days": 211,
+      "stale_address": false,
+      "stale_surname": false,
+      "stale_employer": false,
+      "corrupted_fields": {
+        "state": {
+          "from": "CA",
+          "to": "CT",
+          "ops": [
+            "cate_val"
+          ]
+        },
+        "email": {
+          "from": "harrison.rossi@me.com",
+          "to": "harrison.rosi@me.com",
+          "ops": [
+            "phonetic"
+          ]
+        }
+      },
+      "swapped_fields": null,
+      "inference_truth": {
+        "age_range": "63-67",
+        "homeowner_status": "Probable Renter"
+      },
+      "inference_wrong": [
+        "age_range",
+        "homeowner_status"
+      ],
+      "occupation_truth": "barber",
+      "occupation_wrong": false,
+      "true_city": "Sacramento, CA, USA",
+      "clean": {
+        "name_first": "Harrison",
+        "name_last": "Rossi",
+        "state": "CA",
+        "zip": "91371",
+        "phone": "(619) 920-3851",
+        "email": "harrison.rossi@me.com",
+        "age_range": "63-67",
+        "homeowner_status": "Probable Renter"
+      },
+      "current": {
+        "name_first": "Harrison",
+        "name_last": "Rossi",
+        "state": "CA",
+        "zip": "91371",
+        "phone": "(619) 920-3851",
+        "email": "harrison.rossi@me.com",
+        "age_range": "63-67",
+        "homeowner_status": "Probable Renter"
+      },
+      "accuracy": 0.8,
+      "fields_present": [
+        "age_range",
+        "confidence",
+        "email",
+        "homeowner_status",
+        "name_first",
+        "name_last",
+        "phone",
+        "record_date",
+        "source",
+        "state",
+        "zip"
+      ],
+      "eligible_fields": [
+        "email",
+        "name_first",
+        "name_last",
+        "phone",
+        "state",
+        "zip"
+      ]
+    },
+    "brk-00014": {
+      "record_age_days": 41,
+      "stale_address": false,
+      "stale_surname": true,
+      "stale_employer": false,
+      "corrupted_fields": {
+        "occupation_title": {
+          "from": "software engineer",
+          "to": "",
+          "ops": [
+            "miss"
+          ]
+        }
+      },
+      "swapped_fields": [
+        "street_address",
+        "unit"
+      ],
+      "inference_truth": {
+        "age_range": "38-42",
+        "income_bracket": "$150K-$199K",
+        "marital_status": "Divorced",
+        "household_size": "1"
+      },
+      "inference_wrong": [],
+      "occupation_truth": "software engineer",
+      "occupation_wrong": false,
+      "true_city": "San Francisco, CA, USA",
+      "clean": {
+        "name_first": "Mia",
+        "name_last": "Green",
+        "street_address": "1903 Calloway Lane",
+        "unit": "Ste 33",
+        "city": "San Francisco",
+        "state": "CA",
+        "zip": "90044",
+        "party": "UNA",
+        "age_range": "38-42",
+        "income_bracket": "$150K-$199K",
+        "marital_status": "Divorced",
+        "household_size": "1"
+      },
+      "current": {
+        "name_first": "Mia",
+        "name_last": "Gonzalez",
+        "street_address": "1903 Calloway Lane",
+        "unit": "Ste 33",
+        "city": "San Francisco",
+        "state": "CA",
+        "zip": "90044",
+        "party": "UNA",
+        "age_range": "38-42",
+        "income_bracket": "$150K-$199K",
+        "marital_status": "Divorced",
+        "household_size": "1"
+      },
+      "accuracy": 0.756,
+      "fields_present": [
+        "age_range",
+        "city",
+        "confidence",
+        "household_size",
+        "income_bracket",
+        "marital_status",
+        "name_first",
+        "name_last",
+        "party",
+        "record_date",
+        "source",
+        "state",
+        "street_address",
+        "unit",
+        "zip"
+      ],
+      "eligible_fields": [
+        "city",
+        "name_first",
+        "name_last",
+        "occupation_title",
+        "party",
+        "state",
+        "street_address",
+        "unit",
+        "zip"
+      ]
+    },
+    "brk-00015": {
+      "record_age_days": 127,
+      "stale_address": false,
+      "stale_surname": false,
+      "stale_employer": false,
+      "corrupted_fields": {
+        "zip": {
+          "from": "90044",
+          "to": "905044",
+          "ops": [
+            "edit"
+          ]
+        }
+      },
+      "swapped_fields": null,
+      "inference_truth": {
+        "age_range": "38-42",
+        "income_bracket": "$150K-$199K",
+        "marital_status": "Divorced"
+      },
+      "inference_wrong": [],
+      "occupation_truth": "software engineer",
+      "occupation_wrong": false,
+      "true_city": "San Francisco, CA, USA",
+      "clean": {
+        "name_first": "Mia",
+        "name_last": "Gonzalez",
+        "dob": "1986-11-06",
+        "street_address": "1903 Calloway Lane",
+        "city": "San Francisco",
+        "state": "CA",
+        "zip": "90044",
+        "party": "UNA",
+        "age_range": "38-42",
+        "income_bracket": "$150K-$199K",
+        "marital_status": "Divorced"
+      },
+      "current": {
+        "name_first": "Mia",
+        "name_last": "Gonzalez",
+        "dob": "1986-11-06",
+        "street_address": "1903 Calloway Lane",
+        "city": "San Francisco",
+        "state": "CA",
+        "zip": "90044",
+        "party": "UNA",
+        "age_range": "38-42",
+        "income_bracket": "$150K-$199K",
+        "marital_status": "Divorced"
+      },
+      "accuracy": 0.756,
+      "fields_present": [
+        "age_range",
+        "alias",
+        "city",
+        "confidence",
+        "dob",
+        "income_bracket",
+        "marital_status",
+        "name_first",
+        "name_last",
+        "party",
+        "record_date",
+        "source",
+        "state",
+        "street_address",
+        "zip"
+      ],
+      "eligible_fields": [
+        "city",
+        "dob",
+        "name_first",
+        "name_last",
+        "party",
+        "state",
+        "street_address",
+        "zip"
+      ]
+    },
+    "brk-00016": {
+      "record_age_days": 471,
+      "stale_address": true,
+      "stale_surname": false,
+      "stale_employer": false,
+      "corrupted_fields": {
+        "name_last": {
+          "from": "Davis",
+          "to": "Daviss",
+          "ops": [
+            "cate_val"
+          ]
+        }
+      },
+      "swapped_fields": null,
+      "inference_truth": {
+        "age_range": "48-52",
+        "homeowner_status": "Probable Renter"
+      },
+      "inference_wrong": [],
+      "occupation_truth": "high school teacher",
+      "occupation_wrong": true,
+      "true_city": "Boise, ID, USA",
+      "clean": {
+        "name_first": "Mason",
+        "name_last": "Davis",
+        "dob": "1973-08-29",
+        "city": "Boise",
+        "state": "ID",
+        "occupation_title": "high school teacher",
+        "age_range": "48-52",
+        "homeowner_status": "Probable Renter"
+      },
+      "current": {
+        "name_first": "Mason",
+        "name_last": "Davis",
+        "dob": "1973-08-29",
+        "city": "Boise",
+        "state": "ID",
+        "occupation_title": "high school teacher",
+        "age_range": "53-57",
+        "homeowner_status": "Probable Renter"
+      },
+      "accuracy": 0.664,
+      "fields_present": [
+        "age_range",
+        "city",
+        "confidence",
+        "dob",
+        "homeowner_status",
+        "name_first",
+        "name_last",
+        "occupation_title",
+        "record_date",
+        "source",
+        "state"
+      ],
+      "eligible_fields": [
+        "city",
+        "dob",
+        "name_first",
+        "name_last",
+        "occupation_title",
+        "state"
+      ]
+    },
+    "brk-00017": {
+      "record_age_days": 301,
+      "stale_address": false,
+      "stale_surname": false,
+      "stale_employer": false,
+      "corrupted_fields": {
+        "name_last": {
+          "from": "Baker",
+          "to": "Backer",
+          "ops": [
+            "cate_val"
+          ]
+        },
+        "zip": {
+          "from": "85271",
+          "to": "80271",
+          "ops": [
+            "edit",
+            "edit"
+          ]
+        },
+        "occupation_title": {
+          "from": "line cook",
+          "to": "line cto ok",
+          "ops": [
+            "edit",
+            "word"
+          ]
+        }
+      },
+      "swapped_fields": null,
+      "inference_truth": {
+        "age_range": "43-47",
+        "income_bracket": "$25K-$49K",
+        "education_level": "High School"
+      },
+      "inference_wrong": [
+        "age_range",
+        "income_bracket"
+      ],
+      "occupation_truth": "line cook",
+      "occupation_wrong": false,
+      "true_city": "Tucson, AZ, USA",
+      "clean": {
+        "name_first": "Michael",
+        "name_last": "Baker",
+        "city": "Tucson",
+        "state": "AZ",
+        "zip": "85271",
+        "email": "michael.baker@verizon.net",
+        "occupation_title": "line cook",
+        "age_range": "43-47",
+        "income_bracket": "$25K-$49K",
+        "education_level": "High School"
+      },
+      "current": {
+        "name_first": "Michael",
+        "name_last": "Baker",
+        "city": "Tucson",
+        "state": "AZ",
+        "zip": "85271",
+        "email": "michael.baker@verizon.net",
+        "occupation_title": "line cook",
+        "age_range": "43-47",
+        "income_bracket": "$25K-$49K",
+        "education_level": "High School"
+      },
+      "accuracy": 0.736,
+      "fields_present": [
+        "age_range",
+        "city",
+        "confidence",
+        "education_level",
+        "email",
+        "income_bracket",
+        "name_first",
+        "name_last",
+        "occupation_title",
+        "record_date",
+        "source",
+        "state",
+        "zip"
+      ],
+      "eligible_fields": [
+        "city",
+        "email",
+        "name_first",
+        "name_last",
+        "occupation_title",
+        "state",
+        "zip"
+      ]
+    },
+    "brk-00018": {
+      "record_age_days": 23,
+      "stale_address": false,
+      "stale_surname": false,
+      "stale_employer": false,
+      "corrupted_fields": {
+        "street_address": {
+          "from": "2722 Birch Avenue",
+          "to": "27 22 Birch Avenue",
+          "ops": [
+            "word"
+          ]
+        }
+      },
+      "swapped_fields": null,
+      "inference_truth": {
+        "age_range": "58-62",
+        "income_bracket": "$75K-$99K"
+      },
+      "inference_wrong": [],
+      "occupation_truth": "graphic designer",
+      "occupation_wrong": false,
+      "true_city": "Billings, MT, USA",
+      "clean": {
+        "name_first": "Malik",
+        "name_last": "Johnson",
+        "dob": "1966",
+        "street_address": "2722 Birch Avenue",
+        "city": "Billings",
+        "state": "MT",
+        "zip": "59625",
+        "phone": "(406) 699-9155",
+        "age_range": "58-62",
+        "income_bracket": "$75K-$99K"
+      },
+      "current": {
+        "name_first": "Malik",
+        "name_last": "Johnson",
+        "dob": "1966",
+        "street_address": "2722 Birch Avenue",
+        "city": "Billings",
+        "state": "MT",
+        "zip": "59625",
+        "phone": "(406) 699-9155",
+        "age_range": "58-62",
+        "income_bracket": "$75K-$99K"
+      },
+      "accuracy": 0.824,
+      "fields_present": [
+        "age_range",
+        "alias",
+        "city",
+        "confidence",
+        "dob",
+        "income_bracket",
+        "name_first",
+        "name_last",
+        "phone",
+        "record_date",
+        "source",
+        "state",
+        "street_address",
+        "zip"
+      ],
+      "eligible_fields": [
+        "city",
+        "dob",
+        "name_first",
+        "name_last",
+        "phone",
+        "state",
+        "street_address",
+        "zip"
+      ]
+    },
+    "brk-00019": {
+      "record_age_days": 217,
+      "stale_address": false,
+      "stale_surname": false,
+      "stale_employer": false,
+      "corrupted_fields": {
+        "name_first": {
+          "from": "Malik",
+          "to": "Malkk",
+          "ops": [
+            "keyboard"
+          ]
+        },
+        "name_last": {
+          "from": "Phillips",
+          "to": "Philldpz",
+          "ops": [
+            "phonetic",
+            "edit"
+          ]
+        },
+        "zip": {
+          "from": "98238",
+          "to": "98328",
+          "ops": [
+            "edit"
+          ]
+        }
+      },
+      "swapped_fields": null,
+      "inference_truth": {
+        "age_range": "33-37",
+        "marital_status": "Single",
+        "household_size": "1"
+      },
+      "inference_wrong": [],
+      "occupation_truth": "hair stylist",
+      "occupation_wrong": false,
+      "true_city": "Seattle, WA, USA",
+      "clean": {
+        "name_first": "Malik",
+        "name_last": "Phillips",
+        "dob": "1993",
+        "street_address": "5718 SE Calloway Place",
+        "city": "Seattle",
+        "state": "WA",
+        "zip": "98238",
+        "age_range": "33-37",
+        "marital_status": "Single",
+        "household_size": "1"
+      },
+      "current": {
+        "name_first": "Malik",
+        "name_last": "Phillips",
+        "dob": "1993",
+        "street_address": "5718 SE Calloway Place",
+        "city": "Seattle",
+        "state": "WA",
+        "zip": "98238",
+        "age_range": "33-37",
+        "marital_status": "Single",
+        "household_size": "1"
+      },
+      "accuracy": 0.588,
+      "fields_present": [
+        "age_range",
+        "city",
+        "confidence",
+        "dob",
+        "household_size",
+        "marital_status",
+        "name_first",
+        "name_last",
+        "record_date",
+        "source",
+        "state",
+        "street_address",
+        "zip"
+      ],
+      "eligible_fields": [
+        "city",
+        "dob",
+        "name_first",
+        "name_last",
+        "state",
+        "street_address",
+        "zip"
+      ]
+    },
+    "brk-00020": {
+      "record_age_days": 180,
+      "stale_address": false,
+      "stale_surname": false,
+      "stale_employer": false,
+      "corrupted_fields": {
+        "name_first": {
+          "from": "Savannah",
+          "to": "Savanah",
+          "ops": [
+            "phonetic"
+          ]
+        },
+        "zip": {
+          "from": "02631",
+          "to": "",
+          "ops": [
+            "miss"
+          ]
+        }
+      },
+      "swapped_fields": null,
+      "inference_truth": {
+        "income_bracket": "$150K-$199K",
+        "education_level": "Some College",
+        "marital_status": "Divorced"
+      },
+      "inference_wrong": [
+        "marital_status"
+      ],
+      "occupation_truth": "chef",
+      "occupation_wrong": false,
+      "true_city": "Boston, MA, USA",
+      "clean": {
+        "name_first": "Savannah",
+        "name_last": "Wright",
+        "city": "Boston",
+        "state": "MA",
+        "phone": "(508) 455-8884",
+        "occupation_title": "chef",
+        "income_bracket": "$150K-$199K",
+        "education_level": "Some College",
+        "marital_status": "Divorced"
+      },
+      "current": {
+        "name_first": "Savannah",
+        "name_last": "Wright",
+        "city": "Boston",
+        "state": "MA",
+        "phone": "(508) 455-8884",
+        "occupation_title": "chef",
+        "income_bracket": "$150K-$199K",
+        "education_level": "Some College",
+        "marital_status": "Divorced"
+      },
+      "accuracy": 0.816,
+      "fields_present": [
+        "city",
+        "confidence",
+        "education_level",
+        "income_bracket",
+        "marital_status",
+        "name_first",
+        "name_last",
+        "occupation_title",
+        "phone",
+        "record_date",
+        "source",
+        "state"
+      ],
+      "eligible_fields": [
+        "city",
+        "name_first",
+        "name_last",
+        "occupation_title",
+        "phone",
+        "state",
+        "zip"
+      ]
+    },
+    "brk-00021": {
+      "record_age_days": 665,
+      "stale_address": false,
+      "stale_surname": false,
+      "stale_employer": true,
+      "corrupted_fields": {
+        "name_first": {
+          "from": "Quinn",
+          "to": "Quin",
+          "ops": [
+            "cate_val"
+          ]
+        },
+        "street_address": {
+          "from": "3149 Birch Trail",
+          "to": "3149Birch Trail",
+          "ops": [
+            "word"
+          ]
+        },
+        "state": {
+          "from": "CA",
+          "to": "NV",
+          "ops": [
+            "cate_val"
+          ]
+        }
+      },
+      "swapped_fields": null,
+      "inference_truth": {
+        "age_range": "53-57",
+        "education_level": "High School",
+        "homeowner_status": "Probable Renter",
+        "household_size": "2"
+      },
+      "inference_wrong": [
+        "age_range"
+      ],
+      "occupation_truth": "line cook",
+      "occupation_wrong": false,
+      "true_city": "Sacramento, CA, USA",
+      "clean": {
+        "name_first": "Quinn",
+        "name_last": "Sanchez",
+        "dob": "1969-11-05",
+        "street_address": "3149 Birch Trail",
+        "unit": "Apt 3",
+        "city": "Sacramento",
+        "state": "CA",
+        "zip": "91353",
+        "phone": "(510) 452-7944",
+        "email": "quinn.sanchez@hotmail.com",
+        "age_range": "53-57",
+        "education_level": "High School",
+        "homeowner_status": "Probable Renter",
+        "household_size": "2"
+      },
+      "current": {
+        "name_first": "Quinn",
+        "name_last": "Sanchez",
+        "dob": "1969-11-05",
+        "street_address": "3149 Birch Trail",
+        "unit": "Apt 3",
+        "city": "Sacramento",
+        "state": "CA",
+        "zip": "91353",
+        "phone": "(510) 452-7944",
+        "email": "quinn.sanchez@hotmail.com",
+        "age_range": "53-57",
+        "education_level": "High School",
+        "homeowner_status": "Probable Renter",
+        "household_size": "2"
+      },
+      "accuracy": 0.788,
+      "fields_present": [
+        "age_range",
+        "alias",
+        "city",
+        "confidence",
+        "dob",
+        "education_level",
+        "email",
+        "homeowner_status",
+        "household_size",
+        "name_first",
+        "name_last",
+        "phone",
+        "record_date",
+        "source",
+        "state",
+        "street_address",
+        "unit",
+        "zip"
+      ],
+      "eligible_fields": [
+        "city",
+        "dob",
+        "email",
+        "name_first",
+        "name_last",
+        "phone",
+        "state",
+        "street_address",
+        "unit",
+        "zip"
+      ]
+    },
+    "brk-00022": {
+      "record_age_days": 2290,
+      "stale_address": true,
+      "stale_surname": false,
+      "stale_employer": false,
+      "corrupted_fields": {},
+      "swapped_fields": null,
+      "inference_truth": {
+        "age_range": "53-57",
+        "education_level": "Associates",
+        "marital_status": "Single",
+        "homeowner_status": "Probable Renter",
+        "household_size": "1"
+      },
+      "inference_wrong": [
+        "household_size"
+      ],
+      "occupation_truth": "IT support specialist",
+      "occupation_wrong": false,
+      "true_city": "St. Louis, MO, USA",
+      "clean": {
+        "name_first": "Evelyn",
+        "name_last": "Stewart",
+        "city": "St. Louis",
+        "state": "MO",
+        "age_range": "53-57",
+        "education_level": "Associates",
+        "marital_status": "Single",
+        "homeowner_status": "Probable Renter",
+        "household_size": "1"
+      },
+      "current": {
+        "name_first": "Evelyn",
+        "name_last": "Stewart",
+        "city": "St. Louis",
+        "state": "MO",
+        "age_range": "63-67",
+        "education_level": "Associates",
+        "marital_status": "Single",
+        "homeowner_status": "Probable Homeowner",
+        "household_size": "1"
+      },
+      "accuracy": 0.72,
+      "fields_present": [
+        "age_range",
+        "alias",
+        "city",
+        "confidence",
+        "education_level",
+        "homeowner_status",
+        "household_size",
+        "marital_status",
+        "name_first",
+        "name_last",
+        "record_date",
+        "source",
+        "state"
+      ],
+      "eligible_fields": [
+        "city",
+        "name_first",
+        "name_last",
+        "state"
+      ]
+    },
+    "brk-00023": {
+      "record_age_days": 355,
+      "stale_address": false,
+      "stale_surname": false,
+      "stale_employer": false,
+      "corrupted_fields": {
+        "name_last": {
+          "from": "Baker",
+          "to": "Bacer",
+          "ops": [
+            "phonetic"
+          ]
+        },
+        "street_address": {
+          "from": "1045 Ravenswood Parkway",
+          "to": "1045 Ravenswood Pkwy",
+          "ops": [
+            "abbrev"
+          ]
+        }
+      },
+      "swapped_fields": null,
+      "inference_truth": {
+        "education_level": "High School",
+        "marital_status": "Single",
+        "homeowner_status": "Renter",
+        "household_size": "2"
+      },
+      "inference_wrong": [
+        "marital_status"
+      ],
+      "occupation_truth": "line cook",
+      "occupation_wrong": false,
+      "true_city": "Tucson, AZ, USA",
+      "clean": {
+        "name_first": "Michael",
+        "name_last": "Baker",
+        "street_address": "1045 Ravenswood Parkway",
+        "city": "Tucson",
+        "state": "AZ",
+        "occupation_title": "line cook",
+        "education_level": "High School",
+        "marital_status": "Single",
+        "homeowner_status": "Renter",
+        "household_size": "2"
+      },
+      "current": {
+        "name_first": "Michael",
+        "name_last": "Baker",
+        "street_address": "1045 Ravenswood Parkway",
+        "city": "Tucson",
+        "state": "AZ",
+        "occupation_title": "line cook",
+        "education_level": "High School",
+        "marital_status": "Single",
+        "homeowner_status": "Renter",
+        "household_size": "2"
+      },
+      "accuracy": 0.736,
+      "fields_present": [
+        "city",
+        "confidence",
+        "education_level",
+        "homeowner_status",
+        "household_size",
+        "marital_status",
+        "name_first",
+        "name_last",
+        "occupation_title",
+        "record_date",
+        "source",
+        "state",
+        "street_address"
+      ],
+      "eligible_fields": [
+        "city",
+        "name_first",
+        "name_last",
+        "occupation_title",
+        "state",
+        "street_address"
+      ]
+    }
+  },
+  "account_meta": {
+    "brk-00001": {
+      "opsec": 78,
+      "coverage": 0.404,
+      "fragmentation": 0.44,
+      "staleness": 0.646,
+      "completeness": 0.482,
+      "accuracy": 0.588,
+      "join_key_overlap": 0.276,
+      "records_for_persona": 4,
+      "is_original": false,
+      "cluster": 3,
+      "dup_index": 0,
+      "febrl_id": "rec-3-dup-0",
+      "source": "marketing_optin",
+      "generation": {
+        "source": "llm",
+        "short": {}
+      }
+    },
+    "brk-00002": {
+      "opsec": 43,
+      "coverage": 0.649,
+      "fragmentation": 0.265,
+      "staleness": 0.401,
+      "completeness": 0.692,
+      "accuracy": 0.728,
+      "join_key_overlap": 0.556,
+      "records_for_persona": 1,
+      "is_original": true,
+      "cluster": 12,
+      "dup_index": null,
+      "febrl_id": "rec-12-org",
+      "source": "property_deed",
+      "generation": {
+        "source": "llm",
+        "short": {}
+      }
+    },
+    "brk-00003": {
+      "opsec": 40,
+      "coverage": 0.67,
+      "fragmentation": 0.25,
+      "staleness": 0.38,
+      "completeness": 0.71,
+      "accuracy": 0.74,
+      "join_key_overlap": 0.58,
+      "records_for_persona": 1,
+      "is_original": true,
+      "cluster": 7,
+      "dup_index": null,
+      "febrl_id": "rec-7-org",
+      "source": "professional_license",
+      "generation": {
+        "source": "llm",
+        "short": {}
+      }
+    },
+    "brk-00004": {
+      "opsec": 37,
+      "coverage": 0.691,
+      "fragmentation": 0.235,
+      "staleness": 0.359,
+      "completeness": 0.728,
+      "accuracy": 0.752,
+      "join_key_overlap": 0.604,
+      "records_for_persona": 1,
+      "is_original": true,
+      "cluster": 2,
+      "dup_index": null,
+      "febrl_id": "rec-2-org",
+      "source": "utility_connect",
+      "generation": {
+        "source": "llm",
+        "short": {}
+      }
+    },
+    "brk-00005": {
+      "opsec": 28,
+      "coverage": 0.754,
+      "fragmentation": 0.19,
+      "staleness": 0.296,
+      "completeness": 0.782,
+      "accuracy": 0.788,
+      "join_key_overlap": 0.676,
+      "records_for_persona": 2,
+      "is_original": true,
+      "cluster": 11,
+      "dup_index": null,
+      "febrl_id": "rec-11-org",
+      "source": "vehicle_registration",
+      "generation": {
+        "source": "llm",
+        "short": {}
+      }
+    },
+    "brk-00006": {
+      "opsec": 12,
+      "coverage": 0.866,
+      "fragmentation": 0.11,
+      "staleness": 0.184,
+      "completeness": 0.878,
+      "accuracy": 0.852,
+      "join_key_overlap": 0.804,
+      "records_for_persona": 1,
+      "is_original": true,
+      "cluster": 14,
+      "dup_index": null,
+      "febrl_id": "rec-14-org",
+      "source": "marketing_optin",
+      "generation": {
+        "source": "llm",
+        "short": {}
+      }
+    },
+    "brk-00007": {
+      "opsec": 42,
+      "coverage": 0.656,
+      "fragmentation": 0.26,
+      "staleness": 0.394,
+      "completeness": 0.698,
+      "accuracy": 0.732,
+      "join_key_overlap": 0.564,
+      "records_for_persona": 1,
+      "is_original": true,
+      "cluster": 13,
+      "dup_index": null,
+      "febrl_id": "rec-13-org",
+      "source": "warranty_card",
+      "generation": {
+        "source": "llm",
+        "short": {}
+      }
+    },
+    "brk-00008": {
+      "opsec": 78,
+      "coverage": 0.404,
+      "fragmentation": 0.44,
+      "staleness": 0.646,
+      "completeness": 0.482,
+      "accuracy": 0.588,
+      "join_key_overlap": 0.276,
+      "records_for_persona": 4,
+      "is_original": false,
+      "cluster": 3,
+      "dup_index": 1,
+      "febrl_id": "rec-3-dup-1",
+      "source": "vehicle_registration",
+      "generation": {
+        "source": "llm",
+        "short": {}
+      }
+    },
+    "brk-00009": {
+      "opsec": 78,
+      "coverage": 0.404,
+      "fragmentation": 0.44,
+      "staleness": 0.646,
+      "completeness": 0.482,
+      "accuracy": 0.588,
+      "join_key_overlap": 0.276,
+      "records_for_persona": 4,
+      "is_original": true,
+      "cluster": 3,
+      "dup_index": null,
+      "febrl_id": "rec-3-org",
+      "source": "voter_file",
+      "generation": {
+        "source": "llm",
+        "short": {}
+      }
+    },
+    "brk-00010": {
+      "opsec": 19,
+      "coverage": 0.817,
+      "fragmentation": 0.145,
+      "staleness": 0.233,
+      "completeness": 0.836,
+      "accuracy": 0.824,
+      "join_key_overlap": 0.748,
+      "records_for_persona": 1,
+      "is_original": true,
+      "cluster": 16,
+      "dup_index": null,
+      "febrl_id": "rec-16-org",
+      "source": "warranty_card",
+      "generation": {
+        "source": "llm",
+        "short": {}
+      }
+    },
+    "brk-00011": {
+      "opsec": 21,
+      "coverage": 0.803,
+      "fragmentation": 0.155,
+      "staleness": 0.247,
+      "completeness": 0.824,
+      "accuracy": 0.816,
+      "join_key_overlap": 0.732,
+      "records_for_persona": 2,
+      "is_original": false,
+      "cluster": 10,
+      "dup_index": 0,
+      "febrl_id": "rec-10-dup-0",
+      "source": "professional_license",
+      "generation": {
+        "source": "llm",
+        "short": {}
+      }
+    },
+    "brk-00012": {
+      "opsec": 24,
+      "coverage": 0.782,
+      "fragmentation": 0.17,
+      "staleness": 0.268,
+      "completeness": 0.806,
+      "accuracy": 0.804,
+      "join_key_overlap": 0.708,
+      "records_for_persona": 1,
+      "is_original": true,
+      "cluster": 8,
+      "dup_index": null,
+      "febrl_id": "rec-8-org",
+      "source": "loyalty_program",
+      "generation": {
+        "source": "llm",
+        "short": {}
+      }
+    },
+    "brk-00013": {
+      "opsec": 25,
+      "coverage": 0.775,
+      "fragmentation": 0.175,
+      "staleness": 0.275,
+      "completeness": 0.8,
+      "accuracy": 0.8,
+      "join_key_overlap": 0.7,
+      "records_for_persona": 1,
+      "is_original": true,
+      "cluster": 4,
+      "dup_index": null,
+      "febrl_id": "rec-4-org",
+      "source": "marketing_optin",
+      "generation": {
+        "source": "llm",
+        "short": {}
+      }
+    },
+    "brk-00014": {
+      "opsec": 36,
+      "coverage": 0.698,
+      "fragmentation": 0.23,
+      "staleness": 0.352,
+      "completeness": 0.734,
+      "accuracy": 0.756,
+      "join_key_overlap": 0.612,
+      "records_for_persona": 2,
+      "is_original": false,
+      "cluster": 1,
+      "dup_index": 0,
+      "febrl_id": "rec-1-dup-0",
+      "source": "voter_file",
+      "generation": {
+        "source": "llm",
+        "short": {}
+      }
+    },
+    "brk-00015": {
+      "opsec": 36,
+      "coverage": 0.698,
+      "fragmentation": 0.23,
+      "staleness": 0.352,
+      "completeness": 0.734,
+      "accuracy": 0.756,
+      "join_key_overlap": 0.612,
+      "records_for_persona": 2,
+      "is_original": true,
+      "cluster": 1,
+      "dup_index": null,
+      "febrl_id": "rec-1-org",
+      "source": "voter_file",
+      "generation": {
+        "source": "llm",
+        "short": {}
+      }
+    },
+    "brk-00016": {
+      "opsec": 59,
+      "coverage": 0.537,
+      "fragmentation": 0.345,
+      "staleness": 0.513,
+      "completeness": 0.596,
+      "accuracy": 0.664,
+      "join_key_overlap": 0.428,
+      "records_for_persona": 1,
+      "is_original": true,
+      "cluster": 15,
+      "dup_index": null,
+      "febrl_id": "rec-15-org",
+      "source": "voter_file",
+      "generation": {
+        "source": "llm",
+        "short": {}
+      }
+    },
+    "brk-00017": {
+      "opsec": 41,
+      "coverage": 0.663,
+      "fragmentation": 0.255,
+      "staleness": 0.387,
+      "completeness": 0.704,
+      "accuracy": 0.736,
+      "join_key_overlap": 0.572,
+      "records_for_persona": 2,
+      "is_original": true,
+      "cluster": 6,
+      "dup_index": null,
+      "febrl_id": "rec-6-org",
+      "source": "marketing_optin",
+      "generation": {
+        "source": "llm",
+        "short": {}
+      }
+    },
+    "brk-00018": {
+      "opsec": 19,
+      "coverage": 0.817,
+      "fragmentation": 0.145,
+      "staleness": 0.233,
+      "completeness": 0.836,
+      "accuracy": 0.824,
+      "join_key_overlap": 0.748,
+      "records_for_persona": 1,
+      "is_original": true,
+      "cluster": 9,
+      "dup_index": null,
+      "febrl_id": "rec-9-org",
+      "source": "credit_header",
+      "generation": {
+        "source": "llm",
+        "short": {}
+      }
+    },
+    "brk-00019": {
+      "opsec": 78,
+      "coverage": 0.404,
+      "fragmentation": 0.44,
+      "staleness": 0.646,
+      "completeness": 0.482,
+      "accuracy": 0.588,
+      "join_key_overlap": 0.276,
+      "records_for_persona": 4,
+      "is_original": false,
+      "cluster": 3,
+      "dup_index": 2,
+      "febrl_id": "rec-3-dup-2",
+      "source": "credit_header",
+      "generation": {
+        "source": "llm",
+        "short": {}
+      }
+    },
+    "brk-00020": {
+      "opsec": 21,
+      "coverage": 0.803,
+      "fragmentation": 0.155,
+      "staleness": 0.247,
+      "completeness": 0.824,
+      "accuracy": 0.816,
+      "join_key_overlap": 0.732,
+      "records_for_persona": 2,
+      "is_original": true,
+      "cluster": 10,
+      "dup_index": null,
+      "febrl_id": "rec-10-org",
+      "source": "professional_license",
+      "generation": {
+        "source": "llm",
+        "short": {}
+      }
+    },
+    "brk-00021": {
+      "opsec": 28,
+      "coverage": 0.754,
+      "fragmentation": 0.19,
+      "staleness": 0.296,
+      "completeness": 0.782,
+      "accuracy": 0.788,
+      "join_key_overlap": 0.676,
+      "records_for_persona": 2,
+      "is_original": false,
+      "cluster": 11,
+      "dup_index": 0,
+      "febrl_id": "rec-11-dup-0",
+      "source": "warranty_card",
+      "generation": {
+        "source": "llm",
+        "short": {}
+      }
+    },
+    "brk-00022": {
+      "opsec": 45,
+      "coverage": 0.635,
+      "fragmentation": 0.275,
+      "staleness": 0.415,
+      "completeness": 0.68,
+      "accuracy": 0.72,
+      "join_key_overlap": 0.54,
+      "records_for_persona": 1,
+      "is_original": true,
+      "cluster": 5,
+      "dup_index": null,
+      "febrl_id": "rec-5-org",
+      "source": "voter_file",
+      "generation": {
+        "source": "llm",
+        "short": {}
+      }
+    },
+    "brk-00023": {
+      "opsec": 41,
+      "coverage": 0.663,
+      "fragmentation": 0.255,
+      "staleness": 0.387,
+      "completeness": 0.704,
+      "accuracy": 0.736,
+      "join_key_overlap": 0.572,
+      "records_for_persona": 2,
+      "is_original": false,
+      "cluster": 6,
+      "dup_index": 0,
+      "febrl_id": "rec-6-dup-0",
+      "source": "vehicle_registration",
+      "generation": {
+        "source": "llm",
+        "short": {}
+      }
+    }
+  }
+}

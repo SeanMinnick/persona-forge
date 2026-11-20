@@ -23,6 +23,7 @@ ROLES = {
     "bible": "sonnet-4.6",
     "handle": "gpt-4o",
     "profiler": "sonnet-4.6",
+    "records": "gpt-4o",
 }
 
 BASE_URL_VAR = "PATAI_BASE_URL"

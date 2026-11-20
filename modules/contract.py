@@ -17,6 +17,11 @@ ALLOWED_OBS_FIELDS = {
     "post_count", "follower_count", "following_count",
     "post_type", "hashtags", "mentions", "like_count", "repost_count", "client",
     "image_prompt", "image_path", "has_image",
+    "name_first", "name_last", "dob", "street_address", "unit",
+    "city", "state", "zip", "phone", "email", "employer",
+    "occupation_title", "party", "age_range", "income_bracket",
+    "education_level", "marital_status", "homeowner_status",
+    "household_size", "alias", "confidence", "source", "record_date",
 }
  
  

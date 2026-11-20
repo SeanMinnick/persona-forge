@@ -196,3 +196,270 @@ TELLS = {
     "reaction": ["obsessed", "living for this", "here for it", "chef's kiss", "10/10 no notes", "i can't", "same", "screaming", "no notes"],
     "domain": ["ship it", "works on my machine", "on shift", "mise en place", "per my last email", "circle back", "EOD", "send it", "pending labs", "type two fun"],
 }
+
+STREET_NAMES = [
+    "Maple", "Oak", "Cedar", "Birch", "Walnut", "Chestnut", "Willow", "Aspen",
+    "Juniper", "Laurel", "Magnolia", "Sycamore", "Hawthorn", "Alder",
+    "Franklin", "Jefferson", "Madison", "Monroe", "Lincoln", "Garfield",
+    "Harrison", "Jackson", "Wilson", "Cleveland", "Taft", "Tyler",
+    "Ridgeway", "Fairview", "Brookside", "Meadowlark", "Summit", "Highland",
+    "Lakeview", "Riverbend", "Stonegate", "Westfield", "Eastgate", "Northvale",
+    "Quarry", "Mill", "Foundry", "Kiln", "Tannery", "Depot", "Granary",
+    "Tazewell", "Burrawang", "Maltby", "Howitt", "Nangiloc", "Beechboro",
+    "Clearwater", "Winterbourne", "Ashcroft", "Halloran", "Pemberton",
+    "Calloway", "Thornbury", "Ravenswood", "Kingsbury", "Weatherly",
+]
+
+STREET_TYPES = ["Street", "Avenue", "Road", "Drive", "Lane", "Court", "Circle",
+                "Boulevard", "Place", "Terrace", "Way", "Trail", "Parkway"]
+
+STREET_TYPE_ABBREV = {
+    "Street": "St", "Avenue": "Ave", "Road": "Rd", "Drive": "Dr", "Lane": "Ln",
+    "Court": "Ct", "Circle": "Cir", "Boulevard": "Blvd", "Place": "Pl",
+    "Terrace": "Ter", "Way": "Way", "Trail": "Trl", "Parkway": "Pkwy",
+}
+
+UNIT_TYPES = ["Apt", "Unit", "Ste", "#"]
+
+DIRECTIONALS = ["N", "S", "E", "W", "NE", "NW", "SE", "SW"]
+
+STATE_ZIP3 = {
+    "AZ": ["850", "852", "853", "856", "857"],
+    "CA": ["900", "902", "913", "917", "926", "940", "945", "950", "958"],
+    "CO": ["800", "802", "803", "805", "806", "808"],
+    "FL": ["320", "327", "330", "331", "334", "336"],
+    "GA": ["300", "303", "305", "310", "312", "316"],
+    "ID": ["832", "836", "837", "838"],
+    "IL": ["600", "601", "606", "607", "615", "617"],
+    "IN": ["460", "462", "464", "465", "467", "474"],
+    "LA": ["700", "701", "703", "705", "707", "708"],
+    "MA": ["010", "015", "019", "021", "024", "026"],
+    "ME": ["039", "040", "041", "043", "044", "049"],
+    "MI": ["480", "481", "483", "485", "488", "492"],
+    "MN": ["550", "551", "553", "554", "556", "559"],
+    "MO": ["630", "631", "636", "640", "641", "650"],
+    "MT": ["590", "591", "593", "594", "596", "598"],
+    "NC": ["270", "272", "274", "275", "278", "282"],
+    "ND": ["580", "581", "582", "583", "585", "587"],
+    "NE": ["680", "681", "683", "685", "687", "689"],
+    "NM": ["870", "871", "873", "875", "878", "880"],
+    "NV": ["889", "890", "891", "893", "894", "897"],
+    "NY": ["100", "104", "112", "117", "122", "142"],
+    "OH": ["430", "432", "441", "443", "445", "452"],
+    "OK": ["730", "731", "734", "740", "741", "744"],
+    "OR": ["970", "971", "972", "973", "974", "977"],
+    "PA": ["150", "152", "170", "173", "180", "191"],
+    "SD": ["570", "571", "573", "575", "576", "577"],
+    "TN": ["370", "372", "374", "377", "379", "381"],
+    "TX": ["750", "752", "757", "760", "770", "787"],
+    "UT": ["840", "841", "843", "844", "846", "847"],
+    "VA": ["220", "222", "232", "235", "238", "244"],
+    "WA": ["980", "981", "982", "983", "985", "989"],
+    "WI": ["530", "531", "534", "537", "541", "548"],
+    "WY": ["820", "821", "824", "826", "828", "830"],
+}
+
+STATE_AREA_CODES = {
+    "AZ": [602, 480, 520, 928], "CA": [213, 310, 415, 510, 619, 707, 916],
+    "CO": [303, 719, 720, 970], "FL": [305, 321, 407, 813, 904],
+    "GA": [404, 470, 678, 706, 912], "ID": [208, 986],
+    "IL": [217, 309, 312, 630, 773], "IN": [219, 317, 574, 765, 812],
+    "LA": [225, 318, 337, 504, 985], "MA": [413, 508, 617, 781, 978],
+    "ME": [207], "MI": [231, 313, 517, 616, 734],
+    "MN": [218, 320, 507, 612, 651], "MO": [314, 417, 573, 636, 816],
+    "MT": [406], "NC": [252, 336, 704, 828, 919],
+    "ND": [701], "NE": [308, 402, 531],
+    "NM": [505, 575], "NV": [702, 725, 775],
+    "NY": [212, 315, 518, 585, 716, 718], "OH": [216, 330, 419, 513, 614],
+    "OK": [405, 539, 580, 918], "OR": [458, 503, 541, 971],
+    "PA": [215, 412, 570, 610, 717], "SD": [605],
+    "TN": [423, 615, 731, 865, 901], "TX": [210, 214, 512, 713, 806, 817],
+    "UT": [385, 435, 801], "VA": [276, 434, 540, 703, 757, 804],
+    "WA": [206, 253, 360, 425, 509], "WI": [262, 414, 608, 715, 920],
+    "WY": [307],
+}
+
+EMAIL_DOMAINS = ["gmail.com", "yahoo.com", "hotmail.com", "outlook.com", "aol.com",
+                 "icloud.com", "comcast.net", "att.net", "live.com", "msn.com",
+                 "protonmail.com", "me.com", "verizon.net", "sbcglobal.net"]
+
+_NAME = ["name_first", "name_last"]
+
+BROKER_SOURCES = [
+    {"source": "voter_file", "refresh_days": 540,
+     "fields": _NAME + ["street_address", "unit", "city", "state", "zip", "dob", "party"]},
+    {"source": "credit_header", "refresh_days": 90,
+     "fields": _NAME + ["street_address", "unit", "city", "state", "zip", "dob", "phone"]},
+    {"source": "utility_connect", "refresh_days": 210,
+     "fields": _NAME + ["street_address", "unit", "city", "state", "zip", "phone"]},
+    {"source": "warranty_card", "refresh_days": 900,
+     "fields": _NAME + ["street_address", "unit", "city", "state", "zip", "email",
+                        "phone", "dob"]},
+    {"source": "magazine_subscription", "refresh_days": 730,
+     "fields": _NAME + ["street_address", "unit", "city", "state", "zip", "email",
+                        "dob"]},
+    {"source": "property_deed", "refresh_days": 1500,
+     "fields": _NAME + ["street_address", "unit", "city", "state", "zip"]},
+    {"source": "vehicle_registration", "refresh_days": 365,
+     "fields": _NAME + ["street_address", "unit", "city", "state", "zip", "dob"]},
+    {"source": "loyalty_program", "refresh_days": 150,
+     "fields": _NAME + ["email", "phone", "street_address", "city", "state", "zip"]},
+    {"source": "professional_license", "refresh_days": 730,
+     "fields": _NAME + ["city", "state", "zip", "phone"]},
+    {"source": "marketing_optin", "refresh_days": 300,
+     "fields": _NAME + ["email", "phone", "city", "state", "zip"]},
+]
+
+EMPLOYER_PREFIXES = ["Cascade", "Summit", "Pioneer", "Meridian", "Keystone", "Lakeside",
+                     "Ironwood", "Brightpath", "Northstar", "Greenline", "Anchor",
+                     "Clearview", "Redstone", "Watershed", "Crosswind", "Harborview"]
+
+EMPLOYER_SUFFIXES = ["LLC", "Inc", "Group", "Partners", "Services", "Associates",
+                     "Co", "Holdings", "Solutions", "Corp", "Enterprises"]
+
+OCCUPATION_EMPLOYER_KIND = {
+    "tech": ["Systems", "Data", "Software", "Networks", "Labs", "Digital"],
+    "creative": ["Studio", "Media", "Creative", "Press", "Design", "Imaging"],
+    "business": ["Financial", "Realty", "Capital", "Insurance", "Advisors", "Brokerage"],
+    "food": ["Kitchen", "Hospitality", "Catering", "Bistro", "Coffee", "Provisions"],
+    "fitness": ["Fitness", "Wellness", "Therapy", "Athletics", "Rehab"],
+    "trades": ["Mechanical", "Electric", "Plumbing", "Contracting", "Builders", "Services"],
+    "academic": ["Research", "Institute", "Academy", "School District", "Laboratories"],
+}
+
+INCOME_BRACKETS = ["<$25K", "$25K-$49K", "$50K-$74K", "$75K-$99K",
+                   "$100K-$149K", "$150K-$199K", "$200K+"]
+
+INCOME_LEVEL_TO_BRACKET = {"low": 1, "middle": 3, "high": 5}
+
+EDUCATION_LADDER = ["No High School", "High School", "Some College", "Associates",
+                    "Bachelors", "Masters", "Doctorate"]
+
+EDUCATION_KEYWORD_LEVEL = [
+    ("Doctorate", 6), ("Juris Doctor", 6), ("Masters", 5), ("Bachelors", 4),
+    ("Associates", 3), ("studying towards", 2), ("Culinary School", 2),
+    ("Certification", 2), ("Certificate", 2), ("License", 2), ("Barbering", 2),
+    ("High School", 1),
+]
+
+HOMEOWNER_STATUS = ["Renter", "Probable Renter", "Probable Homeowner", "Homeowner"]
+
+MARITAL_CODES = {
+    "single": "Single", "in a relationship": "Single", "married": "Married",
+    "divorced": "Divorced", "widowed": "Widowed", "it is complicated": "Single",
+}
+
+MARITAL_LADDER = ["Single", "Married", "Divorced", "Widowed", "Unknown"]
+
+GENDER_CODES = {"male": "M", "female": "F", "non-binary": "U"}
+
+STATE_VARIANTS = {
+    "AZ": ["AR", "AL", "NM"], "CA": ["CO", "CT", "NV"], "CO": ["CA", "CT", "KS"],
+    "FL": ["GA", "AL", "SC"], "GA": ["FL", "AL", "SC"], "ID": ["IA", "IL", "IN"],
+    "IL": ["IA", "IN", "ID"], "IN": ["IL", "IA", "OH"], "LA": ["MS", "AR", "TX"],
+    "MA": ["ME", "MD", "MI"], "ME": ["MA", "MD", "MN"], "MI": ["MN", "MO", "MS"],
+    "MN": ["MI", "MO", "MS"], "MO": ["MT", "MN", "MI"], "MT": ["MO", "MN", "ND"],
+    "NC": ["SC", "ND", "NE"], "ND": ["SD", "NC", "NE"], "NE": ["NV", "NC", "ND"],
+    "NM": ["NV", "NY", "NE"], "NV": ["NE", "NM", "NY"], "NY": ["NV", "NJ", "NM"],
+    "OH": ["OK", "OR", "IA"], "OK": ["OH", "OR", "AR"], "OR": ["OH", "OK", "WA"],
+    "PA": ["VA", "MD", "OH"], "SD": ["ND", "SC", "NE"], "TN": ["TX", "KY", "NC"],
+    "TX": ["TN", "OK", "NM"], "UT": ["NV", "CO", "ID"], "VA": ["WV", "VT", "PA"],
+    "WA": ["WI", "WV", "OR"], "WI": ["WA", "WV", "MI"], "WY": ["WI", "WV", "MT"],
+}
+
+PARTY_CODES = ["DEM", "REP", "IND", "UNA", "GRN", "LIB"]
+
+KEYBOARD_ROWS = [
+    "1234567890",
+    "qwertyuiop",
+    "asdfghjkl",
+    "zxcvbnm",
+]
+
+OCR_PAIRS = [
+    ("0", "O"), ("1", "l"), ("1", "I"), ("2", "Z"), ("5", "S"), ("8", "B"),
+    ("6", "G"), ("9", "g"), ("m", "rn"), ("w", "vv"), ("d", "cl"), ("h", "li"),
+    ("n", "ri"), ("b", "lo"), ("k", "lc"), ("y", "v"), ("t", "f"), ("q", "g"),
+    ("u", "ii"), ("B", "8"), ("D", "O"), ("G", "C"), ("Q", "O"), ("S", "5"),
+]
+
+PHONETIC_RULES = [
+    ("ALL", "ph", "f"), ("ALL", "f", "ph"), ("ALL", "ck", "k"), ("ALL", "k", "c"),
+    ("ALL", "c", "k"), ("ALL", "x", "ks"), ("ALL", "z", "s"), ("ALL", "s", "z"),
+    ("ALL", "ie", "ei"), ("ALL", "ei", "ie"), ("ALL", "ou", "ow"), ("ALL", "ow", "ou"),
+    ("ALL", "ae", "e"), ("ALL", "oe", "e"), ("ALL", "ght", "t"), ("ALL", "gh", "g"),
+    ("ALL", "tion", "sion"), ("ALL", "sion", "tion"), ("ALL", "ance", "ence"),
+    ("ALL", "ence", "ance"), ("ALL", "ible", "able"), ("ALL", "able", "ible"),
+    ("ALL", "y", "i"), ("ALL", "oo", "u"), ("ALL", "ea", "ee"), ("ALL", "ee", "ea"),
+    ("ALL", "dg", "j"), ("ALL", "j", "g"),
+    ("START", "wr", "r"), ("START", "kn", "n"), ("START", "gn", "n"),
+    ("START", "ps", "s"), ("START", "mac", "mc"), ("START", "mc", "mac"),
+    ("START", "sch", "sh"), ("START", "sh", "sch"), ("START", "h", ""),
+    ("MIDDLE", "ge", "ke"), ("MIDDLE", "tt", "t"), ("MIDDLE", "ll", "l"),
+    ("MIDDLE", "ss", "s"), ("MIDDLE", "nn", "n"), ("MIDDLE", "mm", "m"),
+    ("MIDDLE", "rr", "r"), ("MIDDLE", "pp", "p"), ("MIDDLE", "ff", "f"),
+    ("END", "le", "ile"), ("END", "er", "re"), ("END", "re", "er"),
+    ("END", "y", "ey"), ("END", "ey", "y"), ("END", "s", "es"), ("END", "es", "s"),
+    ("END", "n", "nn"), ("END", "t", "te"), ("END", "e", ""),
+]
+
+NICKNAMES = {
+    "James": ["Jim", "Jimmy", "Jamie"], "Michael": ["Mike", "Mikey", "Mick"],
+    "David": ["Dave", "Davey"], "Chris": ["Christopher", "Cris"],
+    "Daniel": ["Dan", "Danny"], "Marcus": ["Marc", "Mark"],
+    "William": ["Will", "Bill", "Billy", "Willy"], "Benjamin": ["Ben", "Benji"],
+    "Thomas": ["Tom", "Tommy"], "Alexander": ["Alex", "Al", "Xander"],
+    "Patrick": ["Pat", "Paddy"], "Samuel": ["Sam", "Sammy"],
+    "Nathaniel": ["Nate", "Nathan"], "Isaac": ["Ike", "Izzy"],
+    "Elijah": ["Eli", "Lijah"], "Henry": ["Hank", "Harry"],
+    "Harrison": ["Harry", "Harris"], "Cameron": ["Cam"], "Evan": ["Ev"],
+    "Oliver": ["Ollie", "Oli"], "Lucas": ["Luke", "Luc"],
+    "Ethan": ["Eth"], "Rafael": ["Rafa", "Ralph"], "Tobias": ["Toby"],
+    "Sarah": ["Sara", "Sal"], "Emily": ["Em", "Emmy", "Emilie"],
+    "Jessica": ["Jess", "Jessie"], "Maria": ["Mary", "Mari"],
+    "Anna": ["Ann", "Annie", "Anne"], "Chloe": ["Clo"],
+    "Grace": ["Gracie"], "Emma": ["Em", "Emmie"], "Olivia": ["Liv", "Livvy"],
+    "Sophia": ["Sophie", "Sofia"], "Isabella": ["Bella", "Izzy", "Isabel"],
+    "Charlotte": ["Charlie", "Lottie"], "Amelia": ["Amy", "Mia"],
+    "Abigail": ["Abby", "Abbie"], "Victoria": ["Vicky", "Tori"],
+    "Penelope": ["Penny"], "Caroline": ["Carrie", "Caro"],
+    "Madelyn": ["Maddie", "Madeline"], "Savannah": ["Sav", "Vannah"],
+    "Aaliyah": ["Aliyah", "Alia"], "Elena": ["Ellie", "Lena"],
+    "Stella": ["Stel"], "Lily": ["Lilly", "Lil"],
+    "Alex": ["Alexander", "Alexandra", "Al"], "Jordan": ["Jord"],
+    "Taylor": ["Tay"], "Casey": ["Case", "Kasey"], "Riley": ["Ry", "Reilly"],
+    "Avery": ["Ave"], "Quinn": ["Quin"], "Sam": ["Samuel", "Samantha"],
+    "Jamie": ["James", "Jaime"], "Charlie": ["Charles"],
+    "Kai": ["Ky"], "Dakota": ["Kody", "Cody"], "Hayden": ["Hadyn"],
+}
+
+SURNAME_VARIANTS = {
+    "Chen": ["Chan", "Chin", "Cheng"], "Smith": ["Smyth", "Smithe", "Smit"],
+    "Patel": ["Pate", "Patell", "Patal"], "Johnson": ["Johnsen", "Jonson", "Johnston"],
+    "Garcia": ["Garcea", "Gracia", "Garciia"], "Kim": ["Kimm", "Khim"],
+    "Nguyen": ["Nguyn", "Newen", "Nugent"], "Brown": ["Browne", "Braun"],
+    "Muller": ["Mueller", "Miller", "Moller"], "Rossi": ["Rosi", "Rossy"],
+    "Martinez": ["Martines", "Martinz"], "Lee": ["Li", "Leigh", "Lea"],
+    "Davis": ["Davies", "Daviss"], "Lopez": ["Lopes", "Loppez"],
+    "Gonzalez": ["Gonzales", "Gonzalaz"], "Wilson": ["Willson", "Wilsonn"],
+    "Anderson": ["Andersen", "Andersson"], "Thomas": ["Thomass", "Tomas"],
+    "Taylor": ["Tayler", "Taylour"], "Moore": ["Moor", "More"],
+    "Jackson": ["Jacksen", "Jakson"], "Martin": ["Martyn", "Martine"],
+    "White": ["Whyte", "Wite"], "Harris": ["Harriss", "Haris"],
+    "Clark": ["Clarke", "Clerk"], "Lewis": ["Louis", "Lewiss"],
+    "Robinson": ["Robertson", "Robinsen"], "Walker": ["Waker", "Walkar"],
+    "Perez": ["Peres", "Perrez"], "Hall": ["Haul", "Halle"],
+    "Young": ["Yung", "Youngs"], "Allen": ["Allan", "Alan"],
+    "Sanchez": ["Sanches", "Sanchz"], "Wright": ["Write", "Rite"],
+    "King": ["Kinge", "Kingg"], "Scott": ["Scot", "Skott"],
+    "Green": ["Greene", "Grean"], "Baker": ["Bakar", "Backer"],
+    "Adams": ["Addams", "Adam"], "Nelson": ["Nelsen", "Neilson"],
+    "Hill": ["Hil", "Hille"], "Ramirez": ["Ramires", "Ramirz"],
+    "Campbell": ["Cambell", "Campbel"], "Mitchell": ["Mitchel", "Michell"],
+    "Roberts": ["Robertz", "Robert"], "Carter": ["Cartar", "Karter"],
+    "Phillips": ["Philips", "Phillip"], "Evans": ["Evens", "Evan"],
+    "Turner": ["Turnor", "Tuner"], "Torres": ["Torrez", "Tores"],
+    "Parker": ["Parkar", "Perker"], "Collins": ["Colins", "Collin"],
+    "Edwards": ["Edward", "Edwardes"], "Stewart": ["Stuart", "Stewert"],
+    "Flores": ["Florez", "Flore"], "Morris": ["Moris", "Morriss"],
+}

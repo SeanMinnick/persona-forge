@@ -49,6 +49,23 @@ def _strip_fence(raw):
     return raw.strip()
 
 
+def _extract_json(raw):
+    text = _strip_fence(raw)
+    try:
+        return json.loads(text)
+    except ValueError as first:
+        decoder = json.JSONDecoder()
+        for i, ch in enumerate(text):
+            if ch not in "{[":
+                continue
+            try:
+                value, _ = decoder.raw_decode(text[i:])
+            except ValueError:
+                continue
+            return value
+        raise first
+
+
 def complete(system, user, max_tokens, role=None, model=None,
              attempts=MAX_ATTEMPTS, as_json=False):
     spec = resolve(role=role, model=model)
@@ -72,9 +89,10 @@ def complete(system, user, max_tokens, role=None, model=None,
             if not as_json:
                 return raw
             try:
-                return json.loads(_strip_fence(raw))
+                return _extract_json(raw)
             except ValueError as e:
-                last = e
+                last = ValueError("%s | %d chars, ends %r"
+                                  % (e, len(raw), raw[-120:]))
         if i + 1 < attempts:
             time.sleep(_retry_after(last) or BACKOFF * (2 ** i))
     raise RuntimeError(f"{spec['name']} failed after {attempts} attempt(s): {last}") from last

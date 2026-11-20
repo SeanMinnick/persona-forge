@@ -19,7 +19,7 @@ from modules import footprint as footprint_planner
  
 HERE = os.path.dirname(os.path.abspath(__file__))
  
-AVAILABLE_MODULES = ["chirp", "canon"]
+AVAILABLE_MODULES = ["chirp", "canon", "broker"]
  
 def load_module(module_id):
     return importlib.import_module(f"modules.{module_id}")
@@ -63,7 +63,10 @@ def main():
     out_dir = os.path.join(HERE, "output", run_name)
     os.makedirs(out_dir, exist_ok=True)
  
-    footprint = footprint_planner.plan(personas, requested, args.seed, strict=args.strict)
+    handle_modules = [m for m in requested
+                      if getattr(load_module(m), "NEEDS_HANDLES", True)]
+    footprint = footprint_planner.plan(personas, handle_modules, args.seed,
+                                       strict=args.strict)
     key_dir = os.path.join(out_dir, "answer_key")
     os.makedirs(key_dir, exist_ok=True)
     with open(os.path.join(key_dir, "footprint.json"), "w") as f:
